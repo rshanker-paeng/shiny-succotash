@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "stylumen-tools": {
+      "source": {
+        "source": "github",
+        "repo": "rshanker-paeng/fantastic-goggles"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "stylumen@stylumen-tools": true
+  }
+}
